@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>ShopEase – Interactive Store</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div><p class="tag">SHOPEASE ONLINE STORE</p><h1>Find your everyday favourites.</h1></div><button id="themeBtn" type="button">Switch theme</button></header>
+<main><section class="toolbar"><label for="search">Search products</label><input id="search" placeholder="Try headphones, bottle..."><p id="liveMessage" aria-live="polite">Welcome! Browse our products.</p></section>
+<section id="products" class="products">
+<article class="product" data-name="wireless headphones"><div class="art">🎧</div><h2>Wireless Headphones</h2><p>Clear sound for study and travel.</p><strong>₹1,499</strong><button class="add" data-product="Wireless Headphones">Add to cart</button></article>
+<article class="product" data-name="smart watch"><div class="art">⌚</div><h2>Smart Watch</h2><p>Track your day in style.</p><strong>₹2,299</strong><button class="add" data-product="Smart Watch">Add to cart</button></article>
+<article class="product" data-name="water bottle"><div class="art">🥤</div><h2>Steel Water Bottle</h2><p>Reusable hydration companion.</p><strong>₹499</strong><button class="add" data-product="Steel Water Bottle">Add to cart</button></article>
+</section>
+<section class="cart"><h2>Your cart <span id="cartCount">0</span></h2><ul id="cartItems"><li>Your cart is empty.</li></ul><button id="clearCart">Clear cart</button></section>
+<section class="interaction"><h2>Quick feedback</h2><input id="feedback" placeholder="Type a message"><button id="sendFeedback">Show message</button><p id="feedbackResult"></p><button id="addOffer">Add today's offer</button><div id="offerArea"></div></section>
+</main><footer>© 2026 ShopEase demo store</footer><script src="script.js"></script></body></html>

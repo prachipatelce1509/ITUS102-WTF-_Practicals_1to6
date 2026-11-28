@@ -1,0 +1,6 @@
+[
+  {"id":1,"destination":"Goa","title":"Coastal Weekend","days":3,"price":7999,"description":"Beach time, local food and a relaxed coastal stay.","emoji":"🏖️"},
+  {"id":2,"destination":"Jaipur","title":"Pink City Heritage","days":2,"price":6499,"description":"Explore forts, colourful markets and royal history.","emoji":"🏰"},
+  {"id":3,"destination":"Manali","title":"Mountain Escape","days":4,"price":11999,"description":"Fresh mountain air, scenic views and peaceful trails.","emoji":"🏔️"},
+  {"id":4,"destination":"Kerala","title":"Backwater Retreat","days":4,"price":13999,"description":"Green landscapes, calm backwaters and local culture.","emoji":"🌴"}
+]

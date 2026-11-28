@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>CityCare Patient Registration</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="card"><header><p>CITYCARE HOSPITAL</p><h1>Patient Registration</h1><span>Complete the form to request an appointment.</span></header>
+<form id="patientForm" novalidate>
+<div class="grid">
+<label>Full name *<input id="fullName" type="text" maxlength="50" placeholder="e.g. Asha Patel" required><small id="nameError"></small></label>
+<label>Email address *<input id="email" type="email" placeholder="you@example.com" required><small id="emailError"></small></label>
+<label>Mobile number *<input id="mobile" type="tel" maxlength="10" placeholder="10-digit mobile number" required><small id="mobileError"></small></label>
+<label>Date of birth *<input id="dob" type="date" required><small id="dobError"></small></label>
+<label>Password *<input id="password" type="password" minlength="8" placeholder="At least 8 characters" required><small id="passwordError"></small></label>
+<label>Confirm password *<input id="confirmPassword" type="password" required><small id="confirmError"></small></label>
+<label>Department *<select id="department" required><option value="">Choose department</option><option>General Medicine</option><option>Cardiology</option><option>Dermatology</option><option>Orthopedics</option><option>Pediatrics</option></select><small id="departmentError"></small></label>
+<label>Preferred appointment date *<input id="appointment" type="date" required><small id="appointmentError"></small></label>
+</div>
+<fieldset><legend>Gender</legend><label class="inline"><input type="radio" name="gender" value="Female" required> Female</label><label class="inline"><input type="radio" name="gender" value="Male"> Male</label><label class="inline"><input type="radio" name="gender" value="Other"> Other</label><small id="genderError"></small></fieldset>
+<label>Address<textarea id="address" rows="3" maxlength="200" placeholder="Your address"></textarea></label>
+<label class="inline"><input id="consent" type="checkbox" required> I confirm that the information provided is correct. *</label><small id="consentError"></small>
+<label>Upload previous report (optional)<input id="report" type="file" accept=".pdf,.jpg,.jpeg,.png"></label>
+<button type="submit">Validate & register</button><p id="formMessage" role="status" aria-live="polite"></p>
+</form><footer>* Required fields. Demo only; no data is sent to a server.</footer></main><script src="script.js"></script></body></html>
